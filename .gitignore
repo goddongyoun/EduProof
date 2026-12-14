@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.data/
+artifacts/
+cache/
+coverage/
+playwright-report/
+test-results/
+public/chain-config.json
+*.log
+.env
+.env.*
+!.env.example
+/EduProof_최종프로젝트_제출.zip
+/*.pptx
+/발표자료/

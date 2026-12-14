@@ -1,0 +1,51 @@
+{
+  "name": "eduproof",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "EduProof — 블록체인 학력증명 최종발표 프로토타입",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "chain": "hardhat node --hostname 127.0.0.1",
+    "api": "tsx server/index.ts",
+    "web": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "compile": "tsx scripts/compile.ts",
+    "test": "tsx --test --test-concurrency=1 tests/core.test.ts tests/ui.test.tsx",
+    "test:core": "tsx --test --test-concurrency=1 tests/core.test.ts",
+    "test:ui": "tsx --test --test-concurrency=1 tests/ui.test.tsx",
+    "verifier": "vite preview --host 127.0.0.1 --port 4174 --strictPort",
+    "format": "prettier --write src shared server scripts tests *.ts *.json *.html README.md"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "canonicalize": "^2.1.0",
+    "ethers": "^6.16.0",
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "pdf-lib": "1.17.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.8",
+    "@types/express": "^5.0.0",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "hardhat": "3.20.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.9.10",
+    "solc": "0.8.30",
+    "tsx": "^4.20.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.4"
+  }
+}
